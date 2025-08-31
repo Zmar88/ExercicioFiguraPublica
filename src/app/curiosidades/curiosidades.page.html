@@ -1,0 +1,72 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Curiosidades</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-list-header>
+    <ion-text color="minhacordois">
+      <h3>Sabias que...</h3>
+    </ion-text>
+  </ion-list-header>
+  <ion-card color="light">
+    <img src="../assets/imagens/096KQm1.jpg" />
+    <ion-card-header>
+      <ion-card-title>Matilde Fidalgo</ion-card-title>
+      <ion-card-subtitle>26 anos, Portugal</ion-card-subtitle>
+    </ion-card-header>
+    <ion-card-content>
+      Matilde Fidalgo, prima de Bernardo, é também jogadora de futebol e
+      atualmente representa o
+      <ion-text color="danger" class="negrito">SL Benfica</ion-text>.
+    </ion-card-content>
+  </ion-card>
+  <div color="minhacor"></div>
+  <div color="minhacor">
+    <ion-list-header color="minhacor">
+      <ion-text color="minhacordois">
+        <h3 color="minhacordois">Hobbies</h3>
+      </ion-text>
+    </ion-list-header>
+    <ion-list-header color="minhacor"
+      >Alguns dos hobbies do Bernardo são...</ion-list-header
+    >
+    <ion-item color="minhacor">
+      <ion-avatar slot="start">
+        <img src="../assets/imagens/livro.png" />
+      </ion-avatar>
+      <ion-label><h3>Ler livros</h3></ion-label>
+    </ion-item>
+    <ion-item color="minhacor">
+      <ion-avatar slot="start">
+        <img src="../assets/imagens/ea.png" />
+      </ion-avatar>
+      <ion-label>
+        <h3>Jogar consola</h3>
+      </ion-label>
+    </ion-item>
+    <ion-item color="minhacor">
+      <ion-avatar slot="start">
+        <img src="../assets/imagens/cozinhar.png" />
+      </ion-avatar>
+      <ion-label>
+        <h3>Cozinhar</h3>
+      </ion-label>
+    </ion-item>
+  </div>
+  <ion-card color="light">
+    <img src="../assets/imagens/familia.jpg" />
+    <ion-card-header>
+      <ion-card-title> Familia de Bernardo Silva</ion-card-title>
+    </ion-card-header>
+  </ion-card>
+</ion-content>
+<style>
+  .negrito {
+    font-weight: bold;
+  }
+</style>

@@ -1,0 +1,91 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Carreira</ion-title>
+  </ion-toolbar>
+</ion-header>
+<style>
+  :root {
+    --ion-safe-area-top: 20px;
+    --ion-safe-area-bottom: 22px;
+  }
+
+  ion-col > div {
+    background-color: #f7f7f7;
+    border: solid 1px #ddd;
+    padding: 10px;
+  }
+</style>
+<ion-content [fullscreen]="true">
+  <ion-card color="light">
+    <img src="../assets/imagens/Dm-GuYpXcAAvCov.jpg" />
+    <ion-card-header>
+      <ion-card-title>A Grande Vitrine</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      Bernardo Silva chegou em 2002 á formação do
+      <ion-text color="danger" class="negrito">SL Benfica</ion-text> onde ficou
+      até 2014, ano em que foi promovido para a equipa B. Estreou-se na segunda
+      divisão portuguesa num empate a 0 com o Trofense, mostrando-se aí ao
+      grande publico.
+    </ion-card-content>
+  </ion-card>
+  <ion-list-header color="minhacor">
+    <ion-text color="minhacordois">
+      <h3 color="minhacor">Acompanha o restante da sua Carreira:</h3>
+    </ion-text>
+  </ion-list-header>
+
+  <ion-item color="minhacor">
+    <ion-avatar slot="start">
+      <img src="../assets/imagens/transferir.png" />
+    </ion-avatar>
+    <ion-label>
+      <ion-text color="warning"><h4>Benfica Formação</h4></ion-text>
+      <p>(2002-2014)</p>
+    </ion-label>
+  </ion-item>
+  <ion-item color="minhacor">
+    <ion-avatar slot="start">
+      <img src="../assets/imagens/transferir.png" />
+    </ion-avatar>
+    <ion-label>
+      <ion-text color="warning"><h4>Benfica B</h4></ion-text>
+      <p>(2014-2015)</p>
+    </ion-label>
+  </ion-item>
+  <ion-item color="minhacor">
+    <ion-avatar slot="start">
+      <img src="../assets/imagens/transferir.png" />
+    </ion-avatar>
+    <ion-label>
+      <ion-text color="warning"><h4>Benfica</h4></ion-text>
+      <p>(2014-2015)</p>
+    </ion-label>
+  </ion-item>
+  <ion-item color="minhacor" lines="inset">
+    <ion-avatar slot="start">
+      <img src="../assets/imagens/d3d312260c0dccd52ab1a7aa399a3337.png" />
+    </ion-avatar>
+    <ion-label>
+      <ion-text color="warning"><h4>Monaco</h4></ion-text>
+      <p>(2015-2018)</p>
+    </ion-label>
+  </ion-item>
+  <ion-item color="minhacor">
+    <ion-avatar slot="start">
+      <img src="../assets/imagens/manchester-city-fc-logo-escudo-badge.png" />
+    </ion-avatar>
+    <ion-label>
+      <ion-text color="warning"><h4>Manchester City</h4></ion-text>
+      <p>(2018-atualidade)</p>
+    </ion-label>
+  </ion-item>
+</ion-content>
+<style>
+  .negrito {
+    font-weight: bold;
+  }
+</style>

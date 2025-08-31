@@ -1,0 +1,49 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Página Inicial</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding" [fullscreen]="true" color="minhacor">
+  <ion-list-header>
+    <ion-text color="dark" class="ion-text-center">
+      <h1>
+        <ion-text color="minhacordois">Bem-vindo</ion-text>
+      </h1>
+      <h6>
+        <ion-text color="light" class="ion-text-normal">
+          Nesta app sobre o Bernardo Silva vais poder aprender tudo sobre o
+          jogador português !</ion-text
+        >
+      </h6>
+    </ion-text>
+  </ion-list-header>
+  <p></p>
+  <div>
+    <img src="../assets/imagens/bernardohome.png" class="imagem" />
+  </div>
+  <p></p>
+  <ion-button
+    shape="round"
+    size="large"
+    expand="full"
+    color="primary"
+    href="/queme"
+    strong="true"
+    class="butao"
+    ><h6>Saber mais sobre o craque</h6></ion-button
+  >
+
+  <p></p>
+</ion-content>
+<style>
+  .imagem {
+    border: 3px solid;
+    border-color: "minhacordois";
+    border-radius: 50%;
+    opacity: 0.9;
+  }
+</style>

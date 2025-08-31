@@ -1,0 +1,47 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Quem é ?</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-card color="light">
+    <img
+      src="../assets/imagens/bernardo_silva_golo_portugal_selecao_selecao_foto_twitter_da_uefa1680ab64defaultlarge_1024.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title>Bernardo Silva</ion-card-title>
+      <ion-card-subtitle>26 anos, Portugal</ion-card-subtitle>
+    </ion-card-header>
+    <ion-card-content>
+      Bernardo Silva é um jogador de futebol português, nasceu em
+      <ion-text color="minhacor" class="negrito">10/08/1994</ion-text> e
+      atualmente representa o
+      <ion-text color="primary" class="negrito">Manchester City</ion-text>,
+      podendo jogar quer a médio ofensivo quer a extremo. Além disso, Bernardo é
+      um dos jogadores mais valiosos do mundo e um dos mais importantes da
+      <ion-text color="danger" class="negrito">"Seleção das Quinas"</ion-text>.
+    </ion-card-content>
+  </ion-card>
+  <ion-item color="minhacor">
+    <ion-label>Valor de mercado atual</ion-label>
+    <ion-badge color="warning" slot="end">70 M €</ion-badge>
+  </ion-item>
+  <ion-item color="minhacor">
+    <ion-label>Transferencia mais cara</ion-label>
+    <ion-badge color="danger" slot="end">40 M €</ion-badge>
+  </ion-item>
+  <ion-item color="minhacor">
+    <ion-label>Altura</ion-label>
+    <ion-badge color="success" slot="end">1, 73 m</ion-badge>
+  </ion-item>
+  <p></p>
+</ion-content>
+<style>
+  .negrito {
+    font-weight: bold;
+  }
+</style>

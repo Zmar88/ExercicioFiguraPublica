@@ -1,0 +1,7 @@
+{
+  "name": "ExFP",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
